@@ -1,12 +1,12 @@
 body {
-  background-color: yellow;
-  color: black;
-  font-family: Times new roman;
-  padding: 20px;
+  background-color:yellow;
+  color:black;
+  font-family:Times new roman;
+  padding:20px;
 }
 
 
 p {
-  margin: 10px;
-  color: orange;
+  margin:10px;
+  color:orange;
 }
